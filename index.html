@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Parquímetro</title>
+  <link rel="stylesheet" href="Estilo/estilo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Parquímetro Interativo</h1>
+
+    <h3>Tabela de Valores</h3>
+    <table class="tabela">
+      <tr>
+        <th>Valor</th>
+        <th>Tempo</th>
+      </tr>
+      <tr>
+        <td>R$ 1,00</td>
+        <td>30 minutos</td>
+      </tr>
+      <tr>
+        <td>R$ 2,00</td>
+        <td>60 minutos</td>
+      </tr>
+      <tr>
+        <td>R$ 3,00</td>
+        <td>120 minutos</td>
+      </tr>
+    </table>
+     <p><span class="alerta">ANTENÇÃO:</span> <br>120 minutos (Tempo máximo permitido)</p>
+
+    <p>Insira o valor em reais:</p>
+    <input type="number" id="valor" step="0.01" min="0">
+    <button id="calcular">Calcular</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="Script/script.js"></script>
+</body>
+</html>
+
